@@ -28,7 +28,7 @@ export const navItems: NavItem[] = [
   {
     title: "加密研究",
     desc: "链上数据与周期洞察",
-    href: "https://www.coingecko.com",
+    href: "https://www.bitget.com/",
     icon: Bitcoin,
     span: "md:col-span-2",
   },

@@ -31,7 +31,7 @@ const navItems = [
   {
     title: "加密研究",
     description: "链上叙事、周期与风险洞察",
-    href: "https://www.coingecko.com",
+    href: "https://www.bitget.com/",
     icon: Bitcoin,
   },
   {
